@@ -1,0 +1,5 @@
+Instructions to Run Locally:
+
+Ensure facebook_page_metrics.csv is in the same directory.
+Install dependencies: pip install pandas numpy matplotlib seaborn scipy statsmodels scikit-learn streamlit plotly
+Run: streamlit run app.py
